@@ -1,0 +1,68 @@
+<!-- gpt_answers.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GPT Answers</title>
+    {% include 'nav_bar.html' %}
+    <!-- Latest compiled and minified CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <!-- Popper JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $(".dropdown-menu a").click(function(){
+                $("#gpt_input").val($(this).data('value'));
+                var form_data = $('form').serialize();
+                form_data += '&gpt_input=' + $(this).data('value');
+                $.ajax({
+                    type: 'POST',
+                    url: '{{ url_for("get_gpt_answer") }}',
+                    data: form_data,
+                    success: function(response){
+                        var data = JSON.parse(response);
+                        var table_html = '<table class="table"><thead><tr><th scope="col">Sanskrit Shloka</th><th scope="col">English Translation</th><th scope="col">Meaning</th></tr></thead><tbody>';
+                        for(var i=0; i<data.length; i++){
+                            table_html += '<tr><td>' + data[i]['shloka']['sanskrit_shloka'] + '</td><td>' + data[i]['shloka']['english_shloka'] + '</td><td>' + data[i]['shloka']['meaning'] + '</td></tr>';
+                        }
+                        table_html += '</tbody></table>';
+                        $('#answer-table').html(table_html);
+                    }
+                });
+            });
+        });
+    </script>
+</head>
+<body>
+    <form method="POST">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="dropdown">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Select Question
+                    </button>
+                    <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                        {% for question in questions %}
+                        <a class="dropdown-item" href="#" data-value="{{ question }}" {% if loop.index == 1 %}selected{% endif %}>{{ question }}</a>
+                        {% endfor %}
+                    </div>
+                    <input type="hidden" name="gpt_input" id="gpt_input">
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <div class="row mt-3">
+        <div class="col-md-12" id="answer-table">
+            <!-- The table will be dynamically generated here -->
+        </div>
+    </div>
+</body>
+</html>

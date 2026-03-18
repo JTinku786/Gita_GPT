@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Bhagavad Gita</title>
+    {% include 'nav_bar.html' %}
+
+    <!-- Latest compiled and minified CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <!-- Popper JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .chapter-label {
+            font-weight: bold;
+        }
+
+        .chapter-select,
+        .search-box {
+            display: block;
+            margin-bottom: 10px;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: #fff;
+        }
+
+        .search-box {
+            width: 100%;
+        }
+
+        #table-container {
+            margin-bottom: 20px;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            background-color: #fff;
+        }
+
+        .data-table th,
+        .data-table td {
+            padding: 12px 15px;
+        }
+
+        .data-table th {
+            background-color: #333;
+            color: #fff;
+            font-weight: bold;
+            text-align: left;
+        }
+
+        .data-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        .data-table tr:hover {
+            background-color: #e2e2e2;
+        }
+
+        #pagination {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .pagination-btn {
+            display: inline-block;
+            padding: 8px 16px;
+            font-size: 16px;
+            color: #333;
+            background-color: #f8f8f8;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .pagination-btn:hover {
+            background-color: #e2e2e2;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .horizontal-line {
+        display: flex;
+        align-items: center;
+        }
+
+        .input-group {
+        display: flex;
+        align-items: center;
+        }
+
+        .chapter-label {
+        margin-right: 5px;
+        }
+
+        .chapter-select {
+        width: 150px;
+        }
+
+        .search-group {
+        margin-left: auto;
+        }
+
+        .search-box {
+        width: 120px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Bhagavad Gita</h1>
+
+    <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="horizontal-line">
+              <div class="input-group">
+                <label for="chapter-select" class="chapter-label">Select the Chapter:</label>
+                <select id="chapter-select" onchange="filterByChapter()" class="chapter-select form-control">
+                    <option value="1" selected>Arjuna Viṣhāda Yoga</option>
+                    <option value="2">Sankhya Yoga</option>
+                    <option value="3">Karma Yoga</option>
+                    <option value="4">Jnana Yoga</option>
+                    <option value="5">Karma Sanyāsa Yoga</option>
+                    <option value="6">Dhyāna Yoga</option>
+                    <option value="7">Vijnana Yoga</option>
+                    <option value="8">Akṣhara Parabrahma Yoga</option>
+                    <option value="9">Rāja Vidyā Yoga</option>
+                    <option value="10">Vibhūti Yoga</option>
+                    <option value="11">Viśhwarūpa Sandarśhana Yoga</option>
+                    <option value="12">Bhakti Yoga</option>
+                    <option value="13">Kṣhetra Kṣhetrajña Vibhāga Yoga</option>
+                    <option value="14">Guṇa Traya Vibhāga Yoga</option>
+                    <option value="15">Puruṣhottama Yoga</option>
+                    <option value="16">Daivāsura Sampad Vibhāga Yoga</option>
+                    <option value="17">Śhraddhā Traya Vibhāga Yoga</option>
+                    <option value="18">Mokṣha Sanyāsa Yoga</option>
+                </select>
+              </div>
+              <div class="input-group search-group">
+                <input type="text" id="search-box" onkeyup="search()" class="search-box form-control" placeholder="Search">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+   
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div id="table-container">
+                    {{ table|safe }}
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12">
+                <div id="pagination">
+                    <button onclick="previousPage()" id="previous-btn" class="pagination-btn">Previous</button>
+                    <button onclick="nextPage()" id="next-btn" class="pagination-btn">Next</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const rowsPerPage = 5;
+        let currentPage = 1;
+        let speechSynthesisUtterance = new SpeechSynthesisUtterance();
+
+        function search() {
+            const input = document.getElementById("search-box");
+            const filter = input.value.toUpperCase();
+            const table = document.querySelector(".data-table");
+            const tr = table.getElementsByTagName("tr");
+
+            for (let i = 1; i < tr.length; i++) {
+                const cells = tr[i].getElementsByTagName("td");
+                let match = false;
+
+                for (let j = 0; j < cells.length; j++) {
+                    if (cells[j]) {
+                        const txtValue = cells[j].textContent || cells[j].innerText;
+                        if (txtValue.toUpperCase().indexOf(filter) > -1) {
+                            match = true;
+                            break;
+                        }
+                    }
+                }
+                tr[i].style.display = match ? "" : "none";
+            }
+        }
+
+        function filterByChapter() {
+            const select = document.getElementById("chapter-select");
+            const selectedChapter = select.value;
+
+            $.ajax({
+                type: "POST",
+                url: "/filter_by_chapter",
+                data: { chapter: selectedChapter },
+                success: function(response) {
+                    const tableContainer = document.getElementById("table-container");
+                    tableContainer.innerHTML = createTableHTML(JSON.parse(response));
+                    currentPage = 1;
+                    updateTableDisplay();
+                },
+                error: function(error) {
+                    console.log(error);
+                }
+            });
+        }
+
+        function createTableHTML(data) {
+            let tableHTML = "<table class='data-table'>";
+            tableHTML += "<tr><th>ID</th><th>Chapter</th><th>Verse</th><th>Shloka</th><th>Transliteration</th><th>HinMeaning</th><th>EngMeaning</th><th>WordMeaning</th><th>Audio</th></tr>";
+
+            for (let i = 0; i < data.length; i++) {
+                tableHTML += "<tr>";
+                tableHTML += `<td>${data[i].ID}</td>`;
+                tableHTML += `<td>${data[i].Chapter}</td>`;
+                tableHTML += `<td>${data[i].Verse}</td>`;
+                tableHTML += `<td>${data[i].Shloka}</td>`;
+                tableHTML += `<td>${data[i].Transliteration}</td>`;
+                tableHTML += `<td>${data[i].HinMeaning}</td>`;
+                tableHTML += `<td>${data[i].EngMeaning}</td>`;
+                tableHTML += `<td>${data[i].WordMeaning}</td>`;
+                tableHTML += `<td><i class="fa fa-volume-up" onclick="playAudio(\`${data[i].Shloka}\`)"></i></td>`;
+                tableHTML += "</tr>";
+            }
+
+            tableHTML += "</table>";
+            return tableHTML;
+        }
+
+        function updateTableDisplay() {
+            const table = document.querySelector(".data-table");
+            const tr = table.getElementsByTagName("tr");
+            const startIndex = (currentPage - 1) * rowsPerPage + 1;
+            const endIndex = startIndex + rowsPerPage;
+
+            for (let i = 1; i < tr.length; i++) {
+                tr[i].style.display = (i >= startIndex && i < endIndex) ? "" : "none";
+            }
+        }
+
+        function previousPage() {
+            if (currentPage > 1) {
+                currentPage--;
+                updateTableDisplay();
+            }
+        }
+
+        function nextPage() {
+            const table = document.querySelector(".data-table");
+            const tr = table.getElementsByTagName("tr");
+            if (currentPage < Math.ceil((tr.length - 1) / rowsPerPage)) {
+                currentPage++;
+                updateTableDisplay();
+            }
+        }
+
+        function playAudio(verse) {
+            window.speechSynthesis.cancel(); // stop any ongoing reading
+            const processedVerse = verse.split('||')[0]; // split the verse and take the first part
+            const utterance = new SpeechSynthesisUtterance(processedVerse); // create a new speech request
+            utterance.lang = "hi-IN"; // set language to Hindi
+            utterance.rate = 0.7; // slower than default speed
+            utterance.pitch = 0.7; // change pitch, range between 0 and 2
+            utterance.volume = 0.8; // change volume, range between 0 and 1
+            window.speechSynthesis.speak(utterance); // make the browser read the verse
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            filterByChapter(); // Call filterByChapter on page load to populate the table
+            playAudio(document.querySelector(".fa-volume-up").getAttribute("onclick").match(/`([^`]*)`/)[1]); // Play the audio of the first verse by default
+        });
+    </script>
+</body>
+
+</html>

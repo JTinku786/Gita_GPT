@@ -1,0 +1,1392 @@
+Question,Answer
+"What is the purpose of life according to the Bhagavad Gita? 
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""What is the purpose of life according to the Bhagavad Gita? Please provide three shlokas from the Bhagavad Gita that best describe the purpose, along with their context, meaning, and translations."",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""यदा यदा हि धर्मस्य ग्लानिर्भवति भारत। अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥"",
+""english_shloka"": ""Yada yada hi dharmasya glanir bhavati bharata, Abhyutthanam adharmasya tadatmanam srjamy aham."",
+""meaning"": ""Whenever and wherever there is a decline in righteousness and an increase in unrighteousness, O Arjuna, at that time I manifest myself."",
+""chapter"": ""4"",
+""verse"": ""7"",
+""context"": ""Lord Krishna explains the purpose of his divine incarnations as upholding dharma (righteousness) and restoring balance in the world.""
+},
+""2"": {
+""sanskrit_shloka"": ""बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते। तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्॥"",
+""english_shloka"": ""Buddhi-yukto jahatiha ubhe sukrta-duskrte, Tasmad yogaya yujyasva yogah karmasu kausalam."",
+""meaning"": ""Endowed with wisdom, one casts off both good and bad actions in this life itself. Therefore, strive for Yoga, which is the art of working skillfully."",
+""chapter"": ""2"",
+""verse"": ""50"",
+""context"": ""Lord Krishna explains the importance of attaining wisdom and the skillful performance of one's duties as a means to achieve the purpose of life.""
+},
+""3"": {
+""sanskrit_shloka"": ""अनन्याश्चिन्तयन्तो मां ये जना: पर्युपासते। तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥"",
+""english_shloka"": ""Ananyas cintayanto mam ye janah paryupasate, Tesam nityabhiyuktanam yoga-ksemam vahamy aham."",
+""meaning"": ""Those who always think of me and engage in exclusive devotion to me, I carry the burden of their welfare and provide for their needs."",
+""chapter"": ""9"",
+""verse"": ""22"",
+""context"": ""Lord Krishna states that the ultimate purpose of life is to develop an unwavering devotion to the divine, which in turn leads to spiritual fulfillment and protection.""
+}"
+"How to be happy
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to be happy? Please provide three shlokas from the Bhagavad Gita that best describe how to be happy, along with their context, meaning, and translations. Also mention the chapter and verse."",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""दु:खेष्वनुद्विग्नमना: सुखेषु विगतस्पृह:। वीतरागभयक्रोध: स्थितधीर्मुनिरुच्यते॥"",
+""english_shloka"": ""Duhkhesv anudvigna-manah sukhesu vigata-sprhah, Vita-raga-bhaya-krodhah sthita-dhir munir ucyate."",
+""meaning"": ""One who is undisturbed in distress, unattached in happiness, free from attachment, fear, and anger, is called a sage with a steady mind."",
+""chapter"": ""2"",
+""verse"": ""56"",
+""context"": ""Lord Krishna describes the characteristics of a wise person who remains calm and composed in both happiness and distress.""
+},
+""2"": {
+""sanskrit_shloka"": ""संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः। योगयुक्तो मुनिर्ब्रह्म नचिरेणाधिगच्छति॥"",
+""english_shloka"": ""Sannyasastu mahabaho duhkham aptum ayogatah, Yoga-yukto munir brahma na cirena adhigacchati."",
+""meaning"": ""O mighty-armed Arjuna, without being connected to Yoga, renunciation is difficult to achieve. But the sage who is engaged in Yoga attains the Absolute quickly."",
+""chapter"": ""5"",
+""verse"": ""6"",
+""context"": ""Lord Krishna emphasizes the importance of Yoga in achieving happiness and spiritual realization.""
+},
+""3"": {
+""sanskrit_shloka"": ""यस्त्वात्मरतिरेव स्यादात्मतृप्तश्च मानवः। आत्मन्येव च सन्तुष्टस्तस्य कार्यं न विद्यते॥"",
+""english_shloka"": ""Yastvatma-ratir eva syad atma-trptas ca manavah, Atmany eva ca santustas tasya karyam na vidyate."",
+""meaning"": ""One who takes pleasure in the self, who is satisfied and content with the self, has no duty left to perform."",
+""chapter"": ""3"",
+""verse"": ""17"",
+""context"": ""Lord Krishna advises that true happiness can be attained by being content and finding satisfaction within oneself.""
+}
+}
+}"
+"What is the meaning of life
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""What is the meaning of life? Please provide three shlokas from the Bhagavad Gita that best describe the meaning of life, along with their context, meaning, and translations. Also mention the chapter and verse."",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते संगोऽस्त्वकर्मणि॥"",
+""english_shloka"": ""Karmany evadhikaras te ma phalesu kadacana, Ma karma-phala-hetur bhur ma te sango 'stv akarmani."",
+""meaning"": ""You have a right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself the cause of the results of your activities, and never be attached to inaction."",
+""chapter"": ""2"",
+""verse"": ""47"",
+""context"": ""Lord Krishna emphasizes the importance of performing one's duties without attachment to the results, which is essential for finding meaning in life.""
+},
+""2"": {
+""sanskrit_shloka"": ""ज्ञानेन तु तदज्ञानं येषां नाशितमात्मनः। तेषामादित्यवज्ज्ञानं प्रकाशयति तत्परम्॥"",
+""english_shloka"": ""Jnanena tu tad ajnanam yesam nasitam atmanah, Tesam adityavaj jnanam prakasayati tat param."",
+""meaning"": ""But for those whose ignorance has been destroyed by the knowledge of the Self, their knowledge, like the sun, reveals the supreme truth."",
+""chapter"": ""5"",
+""verse"": ""16"",
+""context"": ""Lord Krishna explains that the true meaning of life is to attain self-realization and knowledge of the supreme truth, which dispels the darkness of ignorance.""
+},
+""3"": {
+""sanskrit_shloka"": ""ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः। लिप्यते न स पापेन पद्मपत्रमिवाम्भसा॥"",
+""english_shloka"": ""Brahmany adhaya karmani sangam tyaktva karoti yah, Lipyate na sa papena padma-patram iva ambhasa."",
+""meaning"": ""One who performs actions offering them to the Supreme, abandoning attachment, is not tainted by sin, just as a lotus leaf remains untouched by water."",
+""chapter"": ""5"",
+""verse"": ""10"",
+""context"": ""Lord Krishna teaches that the meaning of life lies in dedicating one's actions to the divine, remaining unattached, and thus staying free from the cycle of karma.""
+}
+}
+}"
+"How to find inner peace
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to deal with stress? Please provide three shlokas from the Bhagavad Gita that best describe how to deal with stress, along with their context, meaning, and translations. Also mention the chapter and verse."",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः। वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते॥"",
+""english_shloka"": ""Duhkhesv anudvigna-manah sukheshu vigata-sprhah, Vita-raga-bhaya-krodhah sthita-dhir munir ucyate."",
+""meaning"": ""The person whose mind is undisturbed in sorrow, who does not crave for happiness, who is free from attachment, fear, and anger, is called a sage of steady wisdom."",
+""chapter"": ""2"",
+""verse"": ""56"",
+""context"": ""Lord Krishna describes the qualities of a sage who remains undisturbed and deals with stress effectively.""
+},
+""2"": {
+""sanskrit_shloka"": ""बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते। तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्॥"",
+""english_shloka"": ""Buddhi-yukto jahatiha ubhe sukrta-duskrte, Tasmad yogaya yujyasva yogah karmasu kausalam."",
+""meaning"": ""Endowed with wisdom, one casts off both good and evil deeds in this life. Therefore, strive for yoga, which is the art of skillful action."",
+""chapter"": ""2"",
+""verse"": ""50"",
+""context"": ""Lord Krishna advises Arjuna to practice yoga, which helps in dealing with stress by skillfully performing actions.""
+},
+""3"": {
+""sanskrit_shloka"": ""तम्विद्याद् दुःखसंयोगवियोगं योगसंज्ञितम्। स निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा॥"",
+""english_shloka"": ""Tam vidyad duhkha-samyoga-viyogam yoga-samjnitam, Sa niscayena yoktavyo yogo 'nirvinnacetasaa."",
+""meaning"": ""Know that yoga is the process of disconnection from union with suffering. One should engage in yoga with determination and an undeterred mind."",
+""chapter"": ""6"",
+""verse"": ""23"",
+""context"": ""Lord Krishna emphasizes the importance of practicing yoga with determination, which helps in dealing with stress by disconnecting from suffering.""
+}
+}
+}"
+"How to deal with stress
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to deal with stress?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः। वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते॥"",
+""english_shloka"": ""Duhkhesv anudvigna-manah sukheshu vigata-sprhah, Vita-raga-bhaya-krodhah sthita-dhir munir ucyate."",
+""meaning"": ""The person whose mind is undisturbed in sorrow, who does not crave for happiness, who is free from attachment, fear, and anger, is called a sage of steady wisdom."",
+""chapter"": ""2"",
+""verse"": ""56"",
+""context"": ""Lord Krishna describes the qualities of a sage who remains undisturbed and deals with stress effectively.""
+},
+""2"": {
+""sanskrit_shloka"": ""बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते। तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्॥"",
+""english_shloka"": ""Buddhi-yukto jahatiha ubhe sukrta-duskrte, Tasmad yogaya yujyasva yogah karmasu kausalam."",
+""meaning"": ""Endowed with wisdom, one casts off both good and evil deeds in this life. Therefore, strive for yoga, which is the art of skillful action."",
+""chapter"": ""2"",
+""verse"": ""50"",
+""context"": ""Lord Krishna advises Arjuna to practice yoga, which helps in dealing with stress by skillfully performing actions.""
+},
+""3"": {
+""sanskrit_shloka"": ""तम्विद्याद् दुःखसंयोगवियोगं योगसंज्ञितम्। स निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा॥"",
+""english_shloka"": ""Tam vidyad duhkha-samyoga-viyogam yoga-samjnitam, Sa niscayena yoktavyo yogo 'nirvinnacetasaa."",
+""meaning"": ""Know that yoga is the process of disconnection from union with suffering. One should engage in yoga with determination and an undeterred mind."",
+""chapter"": ""6"",
+""verse"": ""23"",
+""context"": ""Lord Krishna emphasizes the importance of practicing yoga with determination, which helps in dealing with stress by disconnecting from suffering.""
+}
+}
+}"
+"How to overcome fear
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to overcome fear?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""अभयं सत्त्वसंशुद्धिर्ज्ञानयोगव्यवस्थितिः। दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम्॥"",
+""english_shloka"": ""Abhayam sattva-sanshuddhir jnana-yoga-vyavasthitih, Danam damas ca yajnas ca svadhyayas tapa arjavam."",
+""meaning"": ""Fearlessness, purification of one's existence, cultivation of spiritual knowledge, charity, self-control, performance of sacrifice, study of sacred texts, austerity, and simplicity."",
+""chapter"": ""16"",
+""verse"": ""1"",
+""context"": ""Lord Krishna lists the divine qualities that lead to spiritual realization and help in overcoming fear.""
+},
+""2"": {
+""sanskrit_shloka"": ""वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते॥"",
+""english_shloka"": ""Vita-raga-bhaya-krodhah sthita-dhir munir ucyate."",
+""meaning"": ""The person who is free from attachment, fear, and anger is called a sage of steady wisdom."",
+""chapter"": ""2"",
+""verse"": ""56"",
+""context"": ""Lord Krishna describes the qualities of a sage who remains undisturbed, overcoming fear and anger.""
+},
+""3"": {
+""sanskrit_shloka"": ""यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः। हर्षामर्षभयोद्वेगैर्मुक्तो यः स च मे प्रियः॥"",
+""english_shloka"": ""Yasman nodvijate loko lokan nodvijate ca yah, Harsa-marsha-bhaya-udvegair mukto yah sa ca me priyah."",
+""meaning"": ""One by whom no one is put into difficulty and who is not disturbed by anyone, who is free from joy, envy, fear, and anxiety, is dear to Me."",
+""chapter"": ""12"",
+""verse"": ""15"",
+""context"": ""Lord Krishna explains the qualities of a person who is dear to Him, which includes freedom from fear and anxiety.""
+}
+}
+}"
+"How to achieve success
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to achieve success?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते संगोऽस्त्वकर्मणि॥"",
+""english_shloka"": ""Karmany evadhikaras te ma phaleshu kadachana, Ma karma-phala-hetur bhur ma te sango 'stv akarmani."",
+""meaning"": ""You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Do not consider yourself the cause of the results of your activities, and do not be attached to not doing your duty."",
+""chapter"": ""2"",
+""verse"": ""47"",
+""context"": ""Lord Krishna explains to Arjuna the importance of focusing on one's duty without attachment to the results, which leads to success.""
+},
+""2"": {
+""sanskrit_shloka"": ""योगस्थः कुरु कर्माणि संगं त्यक्त्वा धनंजय। सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥"",
+""english_shloka"": ""Yogasthah kuru karmani sangam tyaktva dhananjaya, Siddhy-asiddhyoh samo bhutva samatvam yoga ucyate."",
+""meaning"": ""Perform your duty equipoised, O Arjuna, abandoning all attachment to success or failure. Such equanimity is called yoga."",
+""chapter"": ""2"",
+""verse"": ""48"",
+""context"": ""Lord Krishna advises Arjuna to be equanimous in success and failure, emphasizing the importance of balance and stability in achieving success.""
+},
+""3"": {
+""sanskrit_shloka"": ""तस्मादसक्तः सततं कार्यं कर्म समाचर। असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः॥"",
+""english_shloka"": ""Tasmad asaktah satatam karyam karma samachara, Asakto hyacharan karma param apnoti purushah."",
+""meaning"": ""Therefore, always perform your duty efficiently and without attachment to the results, for by working without attachment one attains the Supreme."",
+""chapter"": ""3"",
+""verse"": ""19"",
+""context"": ""Lord Krishna emphasizes the importance of performing one's duty without attachment to success, which ultimately leads to the highest attainment.""
+}
+}
+}"
+"How to find purpose
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to find purpose?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""स्वधर्मे निधनं श्रेयः परधर्मो भयावहः।"",
+""english_shloka"": ""Swadharme nidhanam shreyah paradharmo bhayavahah."",
+""meaning"": ""It is better to die in one's own duty, for to follow another's duty is dangerous."",
+""chapter"": ""3"",
+""verse"": ""35"",
+""context"": ""Lord Krishna explains the importance of following one's own dharma or duty, which is essential for finding one's purpose in life.""
+},
+""2"": {
+""sanskrit_shloka"": ""विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः। निर्ममो निरहङ्कारः स शान्तिमधिगच्छति॥"",
+""english_shloka"": ""Vihaya kaman yah sarvan puman charati nihsprihah, Nirmamo nirahankarah sa shantim adhigacchati."",
+""meaning"": ""A person who has given up all desires for sense gratification, who lives free from desires, who has given up all sense of proprietorship and is devoid of false ego—such a person attains real peace."",
+""chapter"": ""2"",
+""verse"": ""71"",
+""context"": ""Lord Krishna describes the qualities of a person who has found their true purpose and lives in a state of peace.""
+},
+""3"": {
+""sanskrit_shloka"": ""बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते। तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्॥"",
+""english_shloka"": ""Buddhi-yukto jahatiha ubhe sukrita-dushkrite, Tasmad yogaya yujyasva yogah karmasu kausalam."",
+""meaning"": ""One who is in union with divine consciousness can free oneself from both good and bad karma in this life. Therefore, strive for yoga, which is the art of working skillfully in proper consciousness."",
+""chapter"": ""2"",
+""verse"": ""50"",
+""context"": ""Lord Krishna emphasizes the importance of yoga and working skillfully in divine consciousness to find one's purpose in life.""
+}
+}
+}"
+"How to love oneself
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","
+{
+""question"": ""How to love oneself?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""उद्धरेदात्मनात्मानं नात्मानमवसादयेत्। आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥"",
+""english_shloka"": ""Uddhared atmana'tmanam na'tmanam avasadayet, Atmaiva hyatmano bandhur atmaiva ripur atmanah."",
+""meaning"": ""One must elevate oneself by one's own efforts and not degrade oneself. The self is the friend of the self, and the self is also the enemy of the self."",
+""chapter"": ""6"",
+""verse"": ""5"",
+""context"": ""Lord Krishna emphasizes the importance of self-improvement and self-love, as one's mind can be both a friend and an enemy.""
+},
+""2"": {
+""sanskrit_shloka"": ""ब्रह्मभूतः प्रसन्नात्मा न शोचति न काङ्क्षति। समः सर्वेषु भूतेषु मद्भक्तिं लभते पराम्॥"",
+""english_shloka"": ""Brahma-bhutah prasannatma na shocati na kankshati, Samah sarveshu bhuteshu mad-bhaktim labhate param."",
+""meaning"": ""One who is situated in divine consciousness becomes joyful, free from lamentation and hankering. Such a person is equal to all beings and attains the highest devotion."",
+""chapter"": ""18"",
+""verse"": ""54"",
+""context"": ""When a person achieves self-realization and understands their divine nature, they develop self-love and compassion towards all beings.""
+},
+""3"": {
+""sanskrit_shloka"": ""विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि। शुनि चैव श्वपाके च पण्डिताः समदर्शिनः॥"",
+""english_shloka"": ""Vidya-vinaya-sampanne brahmane gavi hastini, Shuni chaiva shva-pake cha panditah sama-darshinah."",
+""meaning"": ""The wise see with equal vision a learned and humble brahmana, a cow, an elephant, a dog, and even an outcast."",
+""chapter"": ""5"",
+""verse"": ""18"",
+""context"": ""Lord Krishna teaches that self-love comes from recognizing the divinity within oneself and others, which leads to equal vision and respect for all beings.""
+}
+}
+}
+
+
+
+
+
+"
+"How to maintain healthy relationships
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to maintain healthy relationships?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""समत्वं योग उच्यते।"",
+""english_shloka"": ""Samatvam yoga uchyate."",
+""meaning"": ""Equanimity is called yoga."",
+""chapter"": ""2"",
+""verse"": ""48"",
+""context"": ""Lord Krishna emphasizes the importance of maintaining balance and equanimity in life, which is essential for building and maintaining healthy relationships.""
+},
+""2"": {
+""sanskrit_shloka"": ""सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु। साधुष्वपि च पापेषु समबुद्धिर्विशिष्यते॥"",
+""english_shloka"": ""Suhrid-mitra-ary-udasina-madhyastha-dveshya-bandhushu, Sadhushvapi cha papeshu sama-buddhir vishishyate."",
+""meaning"": ""One who maintains a balanced mind towards friends, enemies, neutrals, mediators, hateful people, relatives, the virtuous, and the sinful is considered superior."",
+""chapter"": ""6"",
+""verse"": ""9"",
+""context"": ""Maintaining equanimity and a balanced mindset towards everyone helps in nurturing healthy relationships.""
+},
+""3"": {
+""sanskrit_shloka"": ""कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते संगोऽस्त्वकर्मणि॥"",
+""english_shloka"": ""Karmany evadhikaras te ma phaleshu kadachana, Ma karma-phala-hetur bhur ma te sango'stvakarmani."",
+""meaning"": ""You have a right to perform your duty, but you are not entitled to the fruits of action. Do not consider yourself the cause of the results of your activities, and do not be attached to inaction."",
+""chapter"": ""2"",
+""verse"": ""47"",
+""context"": ""Focusing on one's duties and responsibilities in relationships without being overly attached to the outcomes helps in maintaining healthy relationships.""
+}
+}
+}"
+"How to forgive
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to forgive?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि। शुनि चैव श्वपाके च पण्डिता: समदर्शिन:॥"",
+""english_shloka"": ""Vidya-vinaya-sampanne brahmane gavi hastini, Shuni chaiva shvapake cha panditah sama-darshinah."",
+""meaning"": ""The truly wise see with equal vision a learned and humble brahmana, a cow, an elephant, a dog, and an outcast."",
+""chapter"": ""5"",
+""verse"": ""18"",
+""context"": ""Seeing everyone with equal vision and understanding their true nature helps in cultivating forgiveness.""
+},
+""2"": {
+""sanskrit_shloka"": ""सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि। ईक्षते योगयुक्तात्मा सर्वत्र समदर्शन:॥"",
+""english_shloka"": ""Sarva-bhuta-stham atmanam sarva-bhutani cha atmani, Ikshate yoga-yuktatma sarvatra sama-darshanah."",
+""meaning"": ""A person who is in union with the Divine, sees the Self present in all beings and all beings in the Self; he sees the same everywhere."",
+""chapter"": ""6"",
+""verse"": ""29"",
+""context"": ""Recognizing the divinity within ourselves and others can help us cultivate forgiveness.""
+},
+""3"": {
+""sanskrit_shloka"": ""यदा संहरते चायं कूर्मोऽङ्गानीव सर्वश:। इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता॥"",
+""english_shloka"": ""Yada samharate chaayam kurmo 'nganiva sarvashah, Indriyani indriyarthebhyas tasya prajna pratishthita."",
+""meaning"": ""When one withdraws their senses from the sense objects, like a tortoise withdrawing its limbs into its shell, their wisdom is firmly established."",
+""chapter"": ""2"",
+""verse"": ""58"",
+""context"": ""By practicing self-control and detachment, one can cultivate forgiveness and let go of grudges.""
+}
+}
+}"
+"How to let go of the past
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to let go of the past?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते संगोऽस्त्वकर्मणि॥"",
+""english_shloka"": ""Karmanye vadhikaraste ma phaleshu kadachana, Ma karma-phala-hetur bhur ma te sango 'stv akarmani."",
+""meaning"": ""You have a right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself the cause of the results of your activities, nor be attached to inaction."",
+""chapter"": ""2"",
+""verse"": ""47"",
+""context"": ""Focusing on one's duties and detaching from the outcomes can help in letting go of the past.""
+},
+""2"": {
+""sanskrit_shloka"": ""विहाय कामान् य: सर्वान् पुमांश्चरति निःस्पृह:। निर्ममो निरहङ्कार: स शान्तिमधिगच्छति॥"",
+""english_shloka"": ""Vihaya kaman yah sarvan pumams charati nihsprihah, Nirmamo nirahankarah sa shantim adhigachchhati."",
+""meaning"": ""One who abandons all desires and acts without craving, possessiveness, or egoism attains peace."",
+""chapter"": ""2"",
+""verse"": ""71"",
+""context"": ""By letting go of attachment, desire, and ego, one can find peace and move beyond the past.""
+},
+""3"": {
+""sanskrit_shloka"": ""वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि। तथा शरीराणि विहाय जीर्णा न्यन्यानि संयाति नवानि देही॥"",
+""english_shloka"": ""Vasamsi jirnani yatha vihaya navani grhnati naro 'parani, Tatha sarirani vihaya jirnany anyani samyati navani dehi."",
+""meaning"": ""As a person sheds worn-out garments and wears new ones, likewise, the soul discards worn-out bodies and enters new ones."",
+""chapter"": ""2"",
+""verse"": ""22"",
+""context"": ""Understanding the impermanence of life can help in letting go of the past and focusing on the present.""
+}
+}
+}"
+"How to build self-confidence
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to build self-confidence?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""उद्धरेदात्मनात्मानं नात्मानमवसादयेत्। आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥"",
+""english_shloka"": ""Uddhared atmana'tmanam na'tmanam avasadayet, Atmaiva hyatmano bandhuratmaiva ripuratmanah."",
+""meaning"": ""One should elevate oneself through self-effort and not degrade oneself. The self is one's friend, and the self is one's enemy."",
+""chapter"": ""6"",
+""verse"": ""5"",
+""context"": ""Building self-confidence comes from self-effort and understanding that you have the power to be your own best friend or worst enemy.""
+},
+""2"": {
+""sanskrit_shloka"": ""बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते। तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्॥"",
+""english_shloka"": ""Buddhi-yukto jahatiha ubhe sukrta-duskrte, Tasmad yogaya yujyasva yogah karmasu kausalam."",
+""meaning"": ""Endowed with the wisdom of evenness of mind, one casts off both good and bad actions in this life. Therefore, strive for the practice of yoga, which is the art of working skillfully."",
+""chapter"": ""2"",
+""verse"": ""50"",
+""context"": ""The practice of yoga and equanimity can help you build self-confidence through skillful actions and detachment from outcomes.""
+},
+""3"": {
+""sanskrit_shloka"": ""तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च। मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम्॥"",
+""english_shloka"": ""Tasmat sarvesu kalesu mam anusmara yudhya cha, Mayyarpita-mano-buddhir mam evaisyasy asamsayah."",
+""meaning"": ""Therefore, always remember me and engage in your duty. By dedicating your mind and intellect to me, you will undoubtedly attain me."",
+""chapter"": ""8"",
+""verse"": ""7"",
+""context"": ""Dedicating one's actions and thoughts to a higher purpose or spiritual ideal can build self-confidence through focus and devotion.""
+}
+}
+}"
+"How to handle difficult people
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to handle difficult people?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""समं पश्यन्हि सर्वत्र समवस्थितमीश्वरम्। न हिनस्त्यात्मनात्मानं ततो याति परां गतिम्॥"",
+""english_shloka"": ""Samam pasyan hi sarvatra samavasthitam ishvaram, Na hinasti atmana'tmanam tato yati param gatim."",
+""meaning"": ""Seeing the Divine equally present everywhere, one does not harm oneself or others; thus one attains the highest goal."",
+""chapter"": ""13"",
+""verse"": ""28"",
+""context"": ""Recognizing the divine presence in all beings can help you cultivate empathy and understanding, allowing you to handle difficult people better.""
+},
+""2"": {
+""sanskrit_shloka"": ""सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि। ईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः॥"",
+""english_shloka"": ""Sarva-bhuta-stham atmanam sarva-bhutani cha'tmani, Iksate yoga-yukta'tma sarvatra sama-darsanah."",
+""meaning"": ""The self-realized person, established in yoga, sees the Self abiding in all beings and all beings in the Self, everywhere he goes."",
+""chapter"": ""6"",
+""verse"": ""29"",
+""context"": ""Developing the ability to see the interconnectedness of all beings can help you handle difficult people with patience and understanding.""
+},
+""3"": {
+""sanskrit_shloka"": ""तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया। उपदेक्ष्यन्ति ते ज्ञानं ज्ञानिनस्तत्त्वदर्शिनः॥"",
+""english_shloka"": ""Tadviddhi pranipatena pariprasnena sevaya, Upadeksyanti te jnanam jnaninas tattva-darsinah."",
+""meaning"": ""Acquire this knowledge by approaching a spiritual master, with humble inquiries and by rendering service. The wise who have realized the Truth will impart this knowledge to you."",
+""chapter"": ""4"",
+""verse"": ""34"",
+""context"": ""Seeking guidance from wise and experienced people can provide you with insights on how to handle difficult people and situations effectively.""
+}
+}
+}"
+"How to communicate effectively
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to communicate effectively?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत्। स्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते॥"",
+""english_shloka"": ""Anudvega-karam vakyam satyam priya-hitam cha yat, Swadhyaya-abhyasanam chaiva van-mayam tapa uchyate."",
+""meaning"": ""Austerity of speech consists in speaking words that are truthful, pleasing, beneficial, and not agitating to others, and also in regularly reciting Vedic literature."",
+""chapter"": ""17"",
+""verse"": ""15"",
+""context"": ""This shloka emphasizes the importance of choosing words that are truthful, pleasing, and beneficial to others, which is crucial for effective communication.""
+},
+""2"": {
+""sanskrit_shloka"": ""यस्य सर्वे समारम्भाः कामसङ्कल्पवर्जिताः। ज्ञानाग्निदग्धकर्माणं तमाहुः पण्डितं बुधाः॥"",
+""english_shloka"": ""Yasya sarve samarambhah kama-sankalpa-varjitah, Jnana-agni-dagdha-karmanam tam ahuh panditam budhah."",
+""meaning"": ""Wise people consider one whose every undertaking is devoid of desire for personal gratification and whose actions are burned by the fire of knowledge as truly learned."",
+""chapter"": ""4"",
+""verse"": ""19"",
+""context"": ""Effective communication involves speaking without personal bias or desire for personal gain, and speaking from a place of knowledge.""
+},
+""3"": {
+""sanskrit_shloka"": ""श्रेयो हि ज्ञानमभ्यासाज्ज्ञानाद्ध्यानं विशिष्यते। ध्यानात्कर्मफलत्यागस्त्यागाच्छान्तिरनन्तरम्॥"",
+""english_shloka"": ""Sreyo hi jnanam abhyasaj jnanad dhyanam visishyate, Dhyanat karma-phala-tyagas tyagac chhantir anantaram."",
+""meaning"": ""Knowledge is superior to blind practice; from knowledge, meditation is better; from meditation, renunciation of the fruits of action is superior; and from renunciation, peace follows."",
+""chapter"": ""12"",
+""verse"": ""12"",
+""context"": ""Acquiring knowledge and practicing meditation can help in developing clarity of thought, which is essential for effective communication. Renouncing the fruits of action leads to inner peace, which in turn fosters better communication.""
+}
+}
+}"
+"How to balance work and life
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to balance work and life?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय। सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥"",
+""english_shloka"": ""Yogasthah kuru karmani sangam tyaktva Dhananjaya, Siddhy-asiddhyoh samo bhutva samatvam yoga uchyate."",
+""meaning"": ""Perform your duty equipoised, O Arjuna, abandoning all attachment to success or failure. Such equanimity is called yoga."",
+""chapter"": ""2"",
+""verse"": ""48"",
+""context"": ""This shloka emphasizes the importance of equanimity and detachment in performing duties, which is essential for balancing work and life.""
+},
+""2"": {
+""sanskrit_shloka"": ""कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥"",
+""english_shloka"": ""Karmany evadhikaras te ma phaleshu kadachana, Ma karma-phala-hetur bhur ma te sango'stv akarmani."",
+""meaning"": ""You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself the cause of the results of your activities, and never be attached to not doing your duty."",
+""chapter"": ""2"",
+""verse"": ""47"",
+""context"": ""By focusing on the duty itself and not the outcomes, one can maintain a sense of balance in both work and personal life.""
+},
+""3"": {
+""sanskrit_shloka"": ""अनाश्रितः कर्मफलं कार्यं कर्म करोति यः। स सन्न्यासी च योगी च न निरग्निर्न चाक्रियः॥"",
+""english_shloka"": ""Anashritah karma-phalam karyam karma karoti yah, Sa sannyasi cha yogi cha na niragnir na chakriyah."",
+""meaning"": ""One who is unattached to the fruits of his work and who works as he is obligated is in the renounced order of life, and he is the true mystic: not he who lights no fire and performs no work."",
+""chapter"": ""6"",
+""verse"": ""1"",
+""context"": ""This shloka suggests that true balance in life comes from working without attachment to the results, which allows one to be present and focused in both work and personal life.""
+}
+}
+}"
+"How to stay motivated
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to stay motivated?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""उद्धरेदात्मनात्मानं नात्मानमवसादयेत्। आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥"",
+""english_shloka"": ""Uddhared atmana'tmanam na'tmanam avasadayet, Atmaiva hyatmano bandhur atmaiva ripuratmanah."",
+""meaning"": ""One must elevate oneself by one's own mind and not degrade oneself. The mind is the friend of the conditioned soul, and his enemy as well."",
+""chapter"": ""6"",
+""verse"": ""5"",
+""context"": ""This shloka emphasizes the importance of self-discipline and self-motivation in our lives. We should strive to be our own friend by keeping ourselves motivated.""
+},
+""2"": {
+""sanskrit_shloka"": ""कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥"",
+""english_shloka"": ""Karmany evadhikaras te ma phaleshu kadachana, Ma karma-phala-hetur bhur ma te sango'stv akarmani."",
+""meaning"": ""You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself the cause of the results of your activities, and never be attached to not doing your duty."",
+""chapter"": ""2"",
+""verse"": ""47"",
+""context"": ""This shloka reminds us to focus on our duties and actions rather than being attached to the outcomes. By doing so, we can stay motivated in our endeavors.""
+},
+""3"": {
+""sanskrit_shloka"": ""तस्मादसक्तः सततं कार्यं कर्म समाचर। असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः॥"",
+""english_shloka"": ""Tasmad asaktah satatam karyam karma samachara, Asakto hyacharan karma param apnoti purushah."",
+""meaning"": ""Therefore, always perform your duty efficiently and without attachment to the results, because by doing work without attachment, one attains the Supreme."",
+""chapter"": ""3"",
+""verse"": ""19"",
+""context"": ""This shloka encourages us to stay motivated by performing our duties with detachment and efficiency, ultimately leading to the attainment of the Supreme.""
+}
+}
+}"
+"How to overcome procrastination
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to overcome procrastination?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय। सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥"",
+""english_shloka"": ""Yogasthah kuru karmani sangam tyaktva dhananjaya, Siddhy-asiddhyoh samo bhutva samatvam yoga uchyate."",
+""meaning"": ""Perform your duties while being established in Yoga, O Arjuna, and abandon attachment. Be impartial to success and failure, for this equanimity is called Yoga."",
+""chapter"": ""2"",
+""verse"": ""48"",
+""context"": ""This shloka encourages us to perform our duties without attachment and with equanimity, which can help us overcome procrastination and focus on the task at hand.""
+},
+""2"": {
+""sanskrit_shloka"": ""आत्मसंयमयोगाग्नौ जुह्वति ज्ञानदीपिते। श्रद्धाविर्यात्मसंयमैर्यमेनानि यजे नरः॥"",
+""english_shloka"": ""Atmasamyamayogagnau juhvati jnanadipite, Shraddhaviryatmasamyamairyamenaani yaje narah."",
+""meaning"": ""One who offers his knowledge, self-control, and efforts as oblations in the fire of self-restraint, practices the highest form of self-discipline."",
+""chapter"": ""4"",
+""verse"": ""26"",
+""context"": ""This shloka emphasizes the importance of self-discipline, which includes self-control and effort. Practicing self-discipline can help us overcome procrastination.""
+},
+""3"": {
+""sanskrit_shloka"": ""उद्धरेदात्मनात्मानं नात्मानमवसादयेत्। आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥"",
+""english_shloka"": ""Uddhared atmana'tmanam na'tmanam avasadayet, Atmaiva hyatmano bandhur atmaiva ripuratmanah."",
+""meaning"": ""One must elevate oneself by one's own mind and not degrade oneself. The mind is the friend of the conditioned soul, and his enemy as well."",
+""chapter"": ""6"",
+""verse"": ""5"",
+""context"": ""This shloka emphasizes the importance of self-motivation and self-discipline in our lives. By taking control of our minds and thoughts, we can overcome procrastination.""
+}
+}
+}"
+"How to make decisions
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to make decisions?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते। तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्॥"",
+""english_shloka"": ""Buddhiyukto jahatiha ubhe sukrita-dushkrite, Tasmad yogaya yujyasva yogah karmasu kaushalam."",
+""meaning"": ""Endowed with wisdom, one casts off both good and bad deeds in this life itself. Therefore, strive for Yoga, which is the art of working skillfully in proper consciousness."",
+""chapter"": ""2"",
+""verse"": ""50"",
+""context"": ""This shloka highlights the importance of wisdom and working in the right consciousness to make better decisions and to perform actions skillfully.""
+},
+""2"": {
+""sanskrit_shloka"": ""श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्। स्वधर्मे निधनं श्रेयः परधर्मो भयावहः॥"",
+""english_shloka"": ""Sreyan svadharmo vigunah paradharmat svanushtitat, Svadharme nidhanam sreyah paradharmo bhayavahah."",
+""meaning"": ""It is better to perform one's own duties imperfectly than to perform another's duties perfectly. Fulfilling one's own responsibilities is preferable, even if they are fraught with risks, while the duties of others are filled with danger."",
+""chapter"": ""3"",
+""verse"": ""35"",
+""context"": ""This shloka suggests that understanding and performing our own duties or responsibilities is crucial in making better decisions, rather than trying to imitate others.""
+},
+""3"": {
+""sanskrit_shloka"": ""तस्मादश्वात्थमनसं सुचेष्टा सुदुर्बलम्। चित्तवयवच्चित्तमाविद्धाविद्धां विचिन्तय॥"",
+""english_shloka"": ""Tasmad ashvatthamanasam sucheshta sudurbalam, Chittavayavachittamaavidhaavidham vichintaya."",
+""meaning"": ""Therefore, one must carefully analyze the mind, which is restless like a strong tree and difficult to control, and discern between the beneficial and the harmful."",
+""chapter"": ""6"",
+""verse"": ""34"",
+""context"": ""This shloka highlights the importance of understanding our own minds and discerning between what is beneficial and harmful when making decisions.""
+}
+}
+}"
+"How to overcome addiction
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to overcome addiction?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""द्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते। सङ्गात् संजायते कामः कामात् क्रोधोऽभिजायते॥"",
+""english_shloka"": ""Dhyayato vishayan pumsah sangas teshu upajayate, Sangat sanjayate kamah kamat krodho 'bhijayate."",
+""meaning"": ""By constantly thinking about sense objects, a person develops attachment to them. Attachment, in turn, gives rise to desire, and from desire, anger is born."",
+""chapter"": ""2"",
+""verse"": ""62"",
+""context"": ""This shloka explains how addiction forms through a process that starts with attachment and eventually leads to anger. Understanding this process can help one overcome addiction.""
+},
+""2"": {
+""sanskrit_shloka"": ""विहाय कामान् यः सर्वान् पुमांश्चरति निःस्पृहः। निर्ममो निरहङ्कारः स शान्तिमधिगच्छति॥"",
+""english_shloka"": ""Vihaya kaman yah sarvan pumams charati nihsprihah, Nirmamo nirahankarah sa shantim adhigachchhati."",
+""meaning"": ""One who abandons all desires, lives free from longing, devoid of the sense of 'I' and 'mine,' attains peace."",
+""chapter"": ""2"",
+""verse"": ""71"",
+""context"": ""This shloka suggests that by letting go of desires, attachments, and the sense of possession, one can attain inner peace and overcome addiction.""
+},
+""3"": {
+""sanskrit_shloka"": ""युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु। युक्तस्वप्नावबोधस्य योगो भवति दुःखहा॥"",
+""english_shloka"": ""Yuktahara-viharasya yukta-cheshtasya karmasu, Yukta-svapnavabodhasya yogo bhavati duhkha-ha."",
+""meaning"": ""Yoga becomes the destroyer of sorrow for those who are moderate in eating and recreation, moderate in their actions, and regulated in sleep and wakefulness."",
+""chapter"": ""6"",
+""verse"": ""17"",
+""context"": ""This shloka emphasizes the importance of balance in one's life, which can help in overcoming addiction by maintaining moderation in all aspects of life.""
+}
+}
+}"
+"How to find true love
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to find true love?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""अध्येष्यते च य इमं धर्म्यं संवादमावयोः। ज्ञानयज्ञेन तेनाहमिष्टः स्यामिति मे मतिः॥"",
+""english_shloka"": ""Adhyeshyate cha ya imam dharmyam samvadam avayoh, Jnana-yajnena tenaham ishtah syamiti me matih."",
+""meaning"": ""And I shall be considered dear to whoever studies this sacred conversation between us, and by the sacrifice of knowledge, they worship me."",
+""chapter"": ""18"",
+""verse"": ""70"",
+""context"": ""In this shloka, Lord Krishna emphasizes the importance of knowledge and the study of sacred texts to understand love, which leads to true love.""
+},
+""2"": {
+""sanskrit_shloka"": ""अभ्यासयोगयुक्तेन चेतसा नान्यगामिना। परमं पुरुषं दिव्यं याति पार्थानुचिन्तयन्॥"",
+""english_shloka"": ""Abhyasa-yoga-yuktena chetasa nanyagamina, Paramam purusham divyam yati partha anuchintayan."",
+""meaning"": ""By constantly contemplating upon the Supreme Divine with a mind engaged in the practice of concentration, and not thinking of anything else, one goes to the Supreme Person, O Partha."",
+""chapter"": ""8"",
+""verse"": ""8"",
+""context"": ""This shloka suggests that focusing on the divine and constantly contemplating it can lead to a higher understanding of love, which ultimately leads to true love.""
+},
+""3"": {
+""sanskrit_shloka"": ""यो मामेवमसम्मूढो जानाति पुरुषोत्तमम्। स सर्वविद्भजति मां सर्वभावेन भारत॥"",
+""english_shloka"": ""Yo mam evam asammudho janati purushottamam, Sa sarvavit bhajati mam sarva-bhavena bharata."",
+""meaning"": ""He who, undeluded, knows me thus as the Supreme Person, O Bharata, he knows all, and he worships me with his whole being."",
+""chapter"": ""15"",
+""verse"": ""19"",
+""context"": ""This shloka indicates that understanding the divine and recognizing the Supreme Person helps one to experience love in its truest form, which can lead to true love.""
+}
+}
+}"
+"How to deal with rejection
+For the above question please provide the answer in json format below
+what I need to go into the json :
+Please provide three shlokas from the Bhagavad Gita that best. For each shloka, provide its Sanskrit and English translations, along with its meaning and context. Also mention chapter , verse
+
+JSON format:
+
+{
+""question"":Here only provide the main question in first line,
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""2"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+},
+""3"": {
+""sanskrit_shloka"": ""..."",
+""english_shloka"": ""..."",
+""meaning"": ""..."",
+""chapter"": ""..."",
+""verse"": ""..."",
+""context"": ""...""
+}
+}","{
+""question"": ""How to deal with rejection?"",
+""shloka"": {
+""1"": {
+""sanskrit_shloka"": ""कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते संगोऽस्त्वकर्मणि॥"",
+""english_shloka"": ""Karmanyevadhikaras te ma phaleshu kadachana, Ma karma-phala-hetur bhur ma te sango'stvakarmani."",
+""meaning"": ""You have a right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself the cause of the results of your activities, and never be attached to not doing your duty."",
+""chapter"": ""2"",
+""verse"": ""47"",
+""context"": ""This shloka teaches us to focus on our actions and not be attached to the outcome, which helps in dealing with rejection by not getting too attached to the results.""
+},
+""2"": {
+""sanskrit_shloka"": ""तांस्तितिक्षस्व भारत।"",
+""english_shloka"": ""Tams titikshasva bharata."",
+""meaning"": ""O descendant of Bharata, tolerate them."",
+""chapter"": ""2"",
+""verse"": ""14"",
+""context"": ""This shloka advises us to develop the ability to tolerate and accept various situations in life, including rejection. By building resilience and emotional strength, we can better deal with rejection.""
+},
+""3"": {
+""sanskrit_shloka"": ""दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः। वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते॥"",
+""english_shloka"": ""Duhkheshv anudvigna-manah sukheshu vigata-sprhah, Vita-raga-bhaya-krodhah sthita-dhir munir uchyate."",
+""meaning"": ""One whose mind remains undisturbed amidst misery, who does not crave for pleasure, and who is free from attachment, fear, and anger, is called a sage of steady wisdom."",
+""chapter"": ""2"",
+""verse"": ""56"",
+""context"": ""This shloka emphasizes the importance of maintaining emotional stability and wisdom in both good and bad situations, including rejection. By developing a balanced and wise mindset, one can cope with rejection more effectively.""
+}
+}
+}"
